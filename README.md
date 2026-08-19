@@ -4,7 +4,12 @@ This is an elephant custom menu.
 This is menu is something I created to launch steam games from my walker.
 I don't guarantee for this to work for you, I'm simply sharing the code I used to get it to work for me.
 
-This menu relies of using steam's url protocol to launch games via the command line.
+This menu relies of using steam's url protocol to launch games via the command line. 
+Command being run to launch the games are:
+
+`steam steam://run/[appid]`
+
+Any launch options you add to the game in steam or specific proton versions do work on my system. Hopefully they work for you as well.
 
 **Note**: the items in the menu are cached. Meaning if you download or remove a game, the menu isn't updated.
 A reboot is required. (or restarting the elephant service)
