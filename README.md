@@ -38,7 +38,12 @@ You can change the prefix to whatever you want, I use /s. It it what you see in 
 Just restart you walker service (and maybe the elephant service as well, I forget).
 A reboot does the trick as well.
 
-With that, you got your steam games launcher menu like in the example (steam games not provided).
+With that, you got your steam games launcher menu like in the example (steam games not included).
+
+## How does this work
+The script looks for all files ending in `.acf` inside the `/steamapps/` directory. Inside each .acf file, it will read and get the appid and the app name. The name is what you see, while the appid is used for searching for the game icon and running the steam command to launch the game.
+
+There is also a list of appids to ignore, these are not added to the menu.
 
 ## Fastfetch of my system
 ![fastfetch.png](fastfetch.png)
