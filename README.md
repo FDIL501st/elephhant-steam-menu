@@ -45,9 +45,6 @@ The script looks for all files ending in `.acf` inside the `/steamapps/` directo
 
 There is also a list of appids to ignore, these are not added to the menu.
 
-## Fastfetch of my system
-![fastfetch.png](fastfetch.png)
-
 ## Variables to maybe edit
 In steam.lua, there are global variables that you can edit to match your situation.
 
@@ -66,7 +63,7 @@ Important thing to note is that your directory path should end at the `/steamapp
 
 `SteamIconLocation` is the directory where steam places the icons for the games.
 
-The values I found out by using my system as reference. I have no clue if it will work in other distros and desktop enviroments. Hopefully they will, else you will have to figure these two variables.
+The values I found out by using my system as reference. I have no clue if it will work in other distros and desktop enviroments. Hopefully they will, else you will have to figure these two variables. 
 
 The default icon can be seen for 3DMark Demo in the example.
 
@@ -77,3 +74,7 @@ The way I got the game icons was by having steam create a desktop shortcut then 
 This variable is a list of app ids for things to not be shown in the list. For example, Steam Linux Runtime 1.0, 2.0, 3.0, 4.0.
 
 If there are apps you don't want to be shown in your menu, you can add their appid here. You can find the appid using [steamdb](https://steamdb.info/).
+
+
+## Fastfetch of my system
+![fastfetch.png](fastfetch.png)
